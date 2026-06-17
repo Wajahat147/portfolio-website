@@ -1,6 +1,7 @@
 # 🚀 3D Developer Portfolio Website (React + TypeScript + Three.js)
 
-[![3D portfolio preview (click to watch video)](./Screenshot_2026-04-08_22-10-00.png)](./screen-capture%20(13).webm)
+<img width="1905" height="966" alt="Screenshot 2026-06-17 165345" src="https://github.com/user-attachments/assets/748458bb-611d-4cb7-9620-dbfbc994a25b" />
+
 
 A modern, high-performance **3D developer portfolio website** built with **React**, **TypeScript**, **Three.js**, **GSAP**, and **WebGL**.
 
