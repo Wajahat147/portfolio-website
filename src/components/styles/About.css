@@ -80,8 +80,9 @@
     width: var(--cWidth);
     justify-content: right;
     max-width: 1920px;
-    height: var(--vh);
-    padding: 0px;
+    min-height: var(--vh);
+    height: auto;
+    padding: 100px 0px;
     opacity: 1;
   }
   .about-me {

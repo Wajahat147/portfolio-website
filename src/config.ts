@@ -12,7 +12,13 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "I am a 4th-semester Computer Science undergraduate at Riphah International University with a passion for building software that solves real-world problems. I enjoy developing full-stack web applications, designing databases, optimizing systems, and transforming ideas into practical digital products. Through academic projects, freelance work, and self-learning, I have gained hands-on experience in web development, database systems, software engineering, and algorithm design. Currently, I am seeking internship and entry-level opportunities where I can contribute, learn from experienced developers, and grow into a professional software engineer."
+        description: [
+            "Building software that solves real business problems.",
+            "Hi, I'm Wajahat Rehman, a Full-Stack Developer passionate about transforming ideas into scalable, user-focused digital products. I help businesses, startups, and organizations turn challenges into practical software solutions through modern web applications, efficient database systems, and clean, maintainable code.",
+            "My expertise spans front-end development, backend systems, database design, and business-focused software solutions. Whether it's a booking platform, management dashboard, custom business tool, or data-driven application, I focus on creating products that are reliable, intuitive, and built for real-world use.",
+            "Through academic projects, freelance work, and continuous self-learning, I have gained hands-on experience designing and developing complete software solutions—from planning and architecture to deployment and optimization. I enjoy solving complex problems, improving user experiences, and building systems that deliver measurable value.",
+            "If you have an idea, a business challenge, or a product you want to bring to life, let's build it together."
+        ]
     },
     experiences: [
         {
