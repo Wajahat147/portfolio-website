@@ -1,191 +1,146 @@
 export const config = {
     developer: {
-        name: "Redoyanul",
-        fullName: "Redoyanul Haque",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
+        name: "Wajahat",
+        fullName: "Muhammad Wajahat Rehman",
+        title: "Software Developer | Full-Stack Web Developer",
+        description: "Software Developer and Computer Science undergraduate at Riphah International University. Passionate about building database-driven web applications, system design, and algorithms."
     },
     social: {
-        github: "red1-for-hek",
-        email: "redoyanul1234@gmail.com",
-        location: "Bangladesh"
+        github: "Wajahat147",
+        email: "wajahatrehman86@gmail.com",
+        location: "Rawalpindi / Islamabad, Pakistan"
     },
     about: {
         title: "About Me",
-        description: "I am a self-taught AI & Full-Stack Developer from Bangladesh. I build intelligent systems, chatbots, and modern web applications. My expertise includes Machine Learning, Deep Learning, NLP, and Full-Stack Web Development with React, Node.js, and Python. Currently building next-gen AI Agents and JARVIS-like Personal Assistants. I have a competitive programming mindset and a deep passion for automation. Code is poetry, AI is the canvas."
+        description: "I am a 4th-semester Computer Science undergraduate at Riphah International University with a passion for building software that solves real-world problems. I enjoy developing full-stack web applications, designing databases, optimizing systems, and transforming ideas into practical digital products. Through academic projects, freelance work, and self-learning, I have gained hands-on experience in web development, database systems, software engineering, and algorithm design. Currently, I am seeking internship and entry-level opportunities where I can contribute, learn from experienced developers, and grow into a professional software engineer."
     },
     experiences: [
         {
-            position: "Learning Something New",
-            company: "Self-Development",
-            period: "2025 - Present",
-            location: "Bangladesh",
-            description: "Continuously exploring emerging technologies, researching advanced AI systems, and pushing the boundaries of what's possible in tech.",
-            responsibilities: [
-                "Researching cutting-edge AI and ML technologies",
-                "Experimenting with new frameworks and tools",
-                "Contributing to open-source projects",
-                "Building innovative personal projects"
-            ],
-            technologies: ["Research", "Innovation", "Open Source", "New Tech"]
-        },
-        {
-            position: "AI Engineer",
-            company: "Freelance & Projects",
-            period: "2025",
-            location: "Bangladesh",
-            description: "Developing intelligent AI systems, chatbots, and machine learning solutions. Building next-gen conversational AI agents and JARVIS-like personal assistants.",
-            responsibilities: [
-                "Building AI-powered chatbots and conversational agents",
-                "Developing machine learning models with TensorFlow and PyTorch",
-                "Working with LLMs and transformer architectures",
-                "Creating autonomous AI systems and automation tools"
-            ],
-            technologies: ["Python", "TensorFlow", "PyTorch", "LLMs", "NLP", "AI Agents"]
-        },
-        {
-            position: "Full-Stack Developer",
-            company: "Freelance & Projects",
-            period: "2024",
-            location: "Bangladesh",
-            description: "Built complete web applications from frontend to backend. Developed responsive UIs, RESTful APIs, and database solutions for various clients and projects.",
-            responsibilities: [
-                "Developing full-stack web applications using React and Node.js",
-                "Building RESTful APIs and integrating databases",
-                "Creating responsive and interactive user interfaces",
-                "Deploying and maintaining web applications"
-            ],
-            technologies: ["React", "Node.js", "MongoDB", "Express", "Next.js", "TypeScript"]
-        },
-        {
-            position: "Python Developer",
-            company: "Self-Taught & Projects",
-            period: "2023",
-            location: "Bangladesh",
-            description: "Dove deep into Python programming, building automation scripts, bots, and mastering the fundamentals of software development and problem-solving.",
-            responsibilities: [
-                "Learning Python programming and core concepts",
-                "Building automation scripts and Discord bots",
-                "Exploring data structures and algorithms",
-                "Participating in competitive programming"
-            ],
-            technologies: ["Python", "Automation", "Scripting", "Discord.py", "Problem Solving"]
-        },
-        {
-            position: "Graphic Designer",
+            position: "Freelance Web Developer",
             company: "Freelance",
-            period: "2022",
-            location: "Bangladesh",
-            description: "Started my creative journey as a graphic designer, creating logos, banners, and visual content. This sparked my passion for technology and digital creation.",
+            period: "2024 - Present",
+            location: "Islamabad, Pakistan",
+            description: "Developed database-driven software solutions for clients by replacing manual workflows with modern web applications.",
             responsibilities: [
-                "Designing logos and brand identity materials",
-                "Creating social media graphics and banners",
-                "Working with clients on creative projects",
-                "Learning design principles and visual aesthetics"
+                "Gathered requirements, designed normalized database schemas, and integrated backend APIs.",
+                "Built responsive, user-friendly frontend interfaces using modern HTML, CSS, and JavaScript.",
+                "Managed end-to-end deployment, client handoff, and system maintenance.",
+                "Delivered a searchable web portal that replaced an Excel-based workflow, improving data accessibility."
             ],
-            technologies: ["Photoshop", "Illustrator", "Canva", "Figma", "Visual Design"]
+            technologies: ["Supabase", "SQL", "JavaScript", "HTML5", "CSS3", "Firebase"]
         },
         {
-            position: "Microsoft Office",
-            company: "Begin Learning",
-            period: "2021",
-            location: "Bangladesh",
-            description: "Started my journey into the digital world by learning Microsoft Office tools. This foundational step introduced me to computers and sparked my curiosity for technology.",
+            position: "Digital Ambassador Intern",
+            company: "AAA Educators",
+            period: "Jul 2025 - Sep 2025",
+            location: "Blue Area, Islamabad, Pakistan",
+            description: "Promoted overseas education services through digital outreach and social media campaigns.",
             responsibilities: [
-                "Learning Microsoft Word, Excel, and PowerPoint",
-                "Creating documents and presentations",
-                "Understanding basic computer operations",
-                "Building foundational digital skills"
+                "Created and executed digital outreach campaigns across multiple social platforms.",
+                "Assisted prospective students with course inquiries and facilitated consultant communication."
             ],
-            technologies: ["MS Word", "MS Excel", "MS PowerPoint", "Computer Basics"]
+            technologies: ["Digital Outreach", "Social Media", "Communication", "Customer Relations"]
+        },
+        {
+            position: "Student & Academic Developer",
+            company: "Riphah International University",
+            period: "2024 - Present",
+            location: "Islamabad, Pakistan",
+            description: "Pursuing BS in Computer Science while maintaining various personal and academic projects.",
+            responsibilities: [
+                "Studied OOP, Data Structures, Database Systems, Analysis of Algorithms, and Computer Architecture.",
+                "Mentored junior students in computer networking and basic coding.",
+                "Designed and coded custom interactive web landing pages for events."
+            ],
+            technologies: ["C++", "Python", "MySQL", "OOP", "Data Structures", "Networking"]
         }
     ],
     projects: [
         {
             id: 1,
-            title: "Drishti",
-            category: "AI / LLM",
-            technologies: "Python, PyTorch, Transformers, FastAPI, React, MongoDB",
-            image: "/images/drishti.png",
-            description: "Bangladesh's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali."
+            title: "Courtside",
+            category: "Full Stack",
+            technologies: "HTML, CSS, JavaScript, Firebase",
+            image: "/images/project-1.webp",
+            description: "Multi-sport reservation platform designed for sports facilities and players with user authentication, slot management, and admin dashboards (In Development)."
         },
         {
             id: 2,
-            title: "VoteChain",
-            category: "Blockchain",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask, Node.js",
-            image: "/images/votechain.png",
-            description: "A decentralized election system built on blockchain technology ensuring transparent, tamper-proof, and verifiable voting. Features smart contracts for vote integrity and real-time result tracking."
+            title: "Football Reservation System (FRS)",
+            category: "Web Application",
+            technologies: "HTML, CSS, JavaScript, Firebase, Firestore",
+            image: "/images/project-2.webp",
+            description: "A complete football ground booking platform connecting players and ground owners with verification systems and search filtering."
         },
         {
             id: 3,
-            title: "EIE - Earthquake Impact Estimator",
-            category: "IoT / Hardware",
-            technologies: "Arduino, C++, IoT Sensors, Python, ML, React",
-            image: "/images/eie.png",
-            description: "A practical circuit-based IoT system utilizing Arduino to predict earthquakes before they strike. Integrates hardware sensors for real-time seismic detection and impact estimation."
+            title: "AeroNex Airline Management System",
+            category: "C++ / Desktop",
+            technologies: "HTML, CSS, JavaScript, C++",
+            image: "/images/project-3.webp",
+            description: "A complete airline reservation and management solution featuring flight scheduling, statistics dashboards, and administrative controls."
         },
         {
             id: 4,
-            title: "GameKroy",
-            category: "Full Stack",
-            technologies: "React, Node.js, MongoDB, Express, Stripe, TailwindCSS",
-            image: "/images/gamekroy.png",
-            description: "A full-featured e-commerce platform for gaming products. Includes user authentication, product catalog, shopping cart, secure payments, order tracking, and admin dashboard."
+            title: "Client Data Management Portal",
+            category: "Database Portal",
+            technologies: "Supabase, SQL, JavaScript, HTML, CSS",
+            image: "/images/project-4.webp",
+            description: "Custom business solution for managing and searching large datasets with fast search functionality and secure access controls."
         },
         {
             id: 5,
-            title: "RedxChess",
-            category: "AI / Game Engine",
-            technologies: "Python, C++, Neural Networks, Bitboards, UCI Protocol",
-            image: "/images/redxchess.png",
-            description: "A high-performance chess engine rated 3640 ELO. Features advanced search algorithms, neural network evaluation, and optimized bitboard representation for lightning-fast move generation."
+            title: "Personalized Event Landing Page",
+            category: "Frontend Design",
+            technologies: "HTML5, CSS3, JavaScript",
+            image: "/images/project-5.webp",
+            description: "Designed and coded a custom, interactive birthday landing page demonstrating front-end development capabilities."
         },
         {
             id: 6,
-            title: "Floodhub",
-            category: "AI / ML",
-            technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
-            image: "/images/floodhub.png",
-            description: "A flood prediction model specifically designed for Bangladesh's river systems. Analyzes weather patterns, water levels, and historical data to provide accurate flood forecasts and alerts."
+            title: "ACO Appliance Scheduler",
+            category: "Python / Optimization",
+            technologies: "Python, Algorithms",
+            image: "/images/placeholder.webp",
+            description: "Applied Ant Colony Optimization to schedule home appliances and reduce peak-hour electricity consumption."
         },
         {
             id: 7,
-            title: "Phoenix",
-            category: "AI Assistant",
-            technologies: "Python, Speech Recognition, PyAutoGUI, OpenAI API, Tkinter",
-            image: "/images/phoenix.png",
-            description: "A JARVIS-inspired personal AI desktop assistant. Controls system functions, manages tasks, answers queries, automates workflows, and provides voice-activated computing experience."
+            title: "Mafia Wars",
+            category: "Python / Game",
+            technologies: "Python, OOP",
+            image: "/images/placeholder.webp",
+            description: "A turn-based social deduction game with role-based mechanics inspired by the Mafia genre (In Development)."
         },
         {
             id: 8,
-            title: "HekTools",
-            category: "Security / Android",
-            technologies: "Kotlin, Android SDK, Firebase, Python, Encryption",
-            image: "/images/hektools.png",
-            description: "An advanced Android monitoring and security research tool. Features remote device management, activity logging, and encrypted data transmission for security testing purposes."
+            title: "Electricity Bill Calculator",
+            category: "Python / Utility",
+            technologies: "Python, OOP",
+            image: "/images/placeholder.webp",
+            description: "Utility application for estimating electricity bills based on unit consumption tracking and tariff-based billing."
         }
     ],
     contact: {
-        email: "redoyanul1234@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+        email: "wajahatrehman86@gmail.com",
+        github: "https://github.com/Wajahat147",
+        linkedin: "https://linkedin.com/in/wajahatrehman",
+        twitter: "https://x.com",
+        facebook: "https://facebook.com",
+        instagram: "https://instagram.com"
     },
     skills: {
         develop: {
-            title: "AI DEVELOPER",
-            description: "Building intelligent systems & AI solutions",
-            details: "Developing AI agents, chatbots, and machine learning models using Python, TensorFlow, and PyTorch. Specializing in LLMs, NLP, deep learning, and autonomous systems.",
-            tools: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Scikit-learn", "LLMs", "NLP", "Deep Learning", "Chatbots", "AI Agents"]
+            title: "SOFTWARE DEVELOPER",
+            description: "Building database-driven & full-stack web applications",
+            details: "Developing full-stack web applications, designing relational schemas, and optimizing database systems. Experienced in C++, JavaScript, Python, and SQL.",
+            tools: ["JavaScript", "Python", "C++", "HTML5", "CSS3", "SQL", "Node.js", "Express.js", "MySQL", "MongoDB", "Supabase", "Firebase"]
         },
         design: {
-            title: "FULL-STACK",
-            description: "Modern web development & scalable applications",
-            details: "Building responsive and performant web applications using React, Next.js, Node.js, and databases. Creating seamless user experiences with modern UI/UX principles.",
-            tools: ["React", "Next.js", "Node.js", "TypeScript", "MongoDB", "PostgreSQL", "TailwindCSS", "REST APIs", "Docker", "Git"]
+            title: "CORE COMPETENCIES",
+            description: "Software engineering & algorithm design",
+            details: "Strong understanding of OOP, DBMS, Data Structures & Algorithms, and Computer Architecture. Experienced with development tools like Git, GitHub, VS Code, and database optimization.",
+            tools: ["OOP", "Data Structures", "Algorithms", "Database Normalization", "System Design", "Git", "GitHub", "VS Code", "Vercel"]
         }
     }
 };
