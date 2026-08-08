@@ -11,7 +11,7 @@ const getDisplayYear = (period: string) => {
 
 const Career = () => {
   return (
-    <div className="career-section section-container">
+    <div className="career-section section-container" id="experience">
       <div className="career-container">
         <h2>
           My career <span>&</span>
@@ -30,7 +30,23 @@ const Career = () => {
                 </div>
                 <h3>{getDisplayYear(exp.period)}</h3>
               </div>
-              <p>{exp.description}</p>
+              <div className="career-details">
+                <p className="career-desc">{exp.description}</p>
+                {exp.responsibilities && exp.responsibilities.length > 0 && (
+                  <ul className="career-responsibilities">
+                    {exp.responsibilities.map((item, idx) => (
+                      <li key={idx}>{item}</li>
+                    ))}
+                  </ul>
+                )}
+                {exp.technologies && (
+                  <div className="career-tech-tags">
+                    {exp.technologies.map((tech, idx) => (
+                      <span key={idx} className="career-tag">{tech}</span>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
           ))}
         </div>
@@ -40,3 +56,4 @@ const Career = () => {
 };
 
 export default Career;
+

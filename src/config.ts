@@ -1,9 +1,25 @@
+export interface ProjectItem {
+    id: number;
+    title: string;
+    subtitle: string;
+    category: string;
+    categoryBadge: string;
+    isClientProject: boolean;
+    role: string;
+    technologies: string[];
+    image: string;
+    description: string;
+    keyFeatures: string[];
+    liveUrl?: string;
+    githubUrl?: string;
+}
+
 export const config = {
     developer: {
         name: "Wajahat",
         fullName: "Muhammad Wajahat Rehman",
-        title: "Software Developer | Full-Stack Web Developer",
-        description: "Software Developer and Computer Science undergraduate at Riphah International University. Passionate about building database-driven web applications, system design, and algorithms."
+        title: "Freelance Full-Stack Web Developer | Web Applications & Business Solutions",
+        description: "Freelance Full-Stack Web Developer specializing in custom production websites, admin dashboards, data portals, e-commerce applications, and business workflow automations for real-world clients."
     },
     social: {
         github: "Wajahat147",
@@ -13,118 +29,290 @@ export const config = {
     about: {
         title: "About Me",
         description: [
-            "Building software that solves real business problems.",
-            "Hi, I'm Wajahat Rehman, a Full-Stack Developer passionate about transforming ideas into scalable, user-focused digital products. I help businesses, startups, and organizations turn challenges into practical software solutions through modern web applications, efficient database systems, and clean, maintainable code.",
-            "My expertise spans front-end development, backend systems, database design, and business-focused software solutions. Whether it's a booking platform, management dashboard, custom business tool, or data-driven application, I focus on creating products that are reliable, intuitive, and built for real-world use.",
-            "Through academic projects, freelance work, and continuous self-learning, I have gained hands-on experience designing and developing complete software solutions—from planning and architecture to deployment and optimization. I enjoy solving complex problems, improving user experiences, and building systems that deliver measurable value.",
-            "If you have an idea, a business challenge, or a product you want to bring to life, let's build it together."
+            "Freelance Full-Stack Web Developer delivering practical digital solutions for real clients.",
+            "I specialize in designing and developing production-ready websites, web applications, custom admin panels, data portals, e-commerce storefronts, and business automation workflows. I help businesses transform manual operations into reliable, streamlined digital systems.",
+            "My client work focuses on creating full-featured solutions—not just static frontends. Whether building customer-facing e-commerce interfaces with client-managed admin panels, internal data management tools, or automated communication workflows, I emphasize clean user interfaces, intuitive content management, and robust backend integration.",
+            "Alongside my freelance delivery experience, I am pursuing a BS in Computer Science at Riphah International University, maintaining a strong foundation in software engineering principles, database systems, and algorithm design."
         ]
     },
     experiences: [
         {
-            position: "Freelance Web Developer",
-            company: "Freelance",
-            period: "2024 - Present",
+            position: "Freelance Full-Stack Web Developer",
+            company: "Freelance / Client Projects",
+            period: "2025 - Present",
             location: "Islamabad, Pakistan",
-            description: "Developed database-driven software solutions for clients by replacing manual workflows with modern web applications.",
+            description: "Designing and developing custom websites, web applications, admin panels, data portals, e-commerce solutions, and business automation workflows for clients.",
             responsibilities: [
-                "Gathered requirements, designed normalized database schemas, and integrated backend APIs.",
-                "Built responsive, user-friendly frontend interfaces using modern HTML, CSS, and JavaScript.",
-                "Managed end-to-end deployment, client handoff, and system maintenance.",
-                "Delivered a searchable web portal that replaced an Excel-based workflow, improving data accessibility."
+                "Designed and developed responsive production websites and custom web applications for real clients.",
+                "Built custom frontend interfaces using React, HTML, CSS, JavaScript, and Tailwind CSS.",
+                "Integrated Firebase and cloud services for authentication, data storage, and backend workflows.",
+                "Developed custom admin panels allowing clients to independently manage website content, products, and media.",
+                "Built data management portals and internal business tools to streamline client operations.",
+                "Implemented email notifications and transactional email workflows for lead management and customer orders.",
+                "Integrated Cloudinary for dynamic image and media asset management.",
+                "Configured hosting, production deployment, custom domains, and DNS management on platforms like Vercel.",
+                "Implemented SEO fundamentals and optimized web applications for search visibility and mobile responsiveness.",
+                "Worked directly with clients to analyze business requirements, scope deliverables, and provide system handoff.",
+                "Built automation workflows for business communication and operational processes using APIs and webhooks."
             ],
-            technologies: ["Supabase", "SQL", "JavaScript", "HTML5", "CSS3", "Firebase"]
+            technologies: [
+                "React",
+                "Tailwind CSS",
+                "JavaScript",
+                "HTML5 / CSS3",
+                "Firebase",
+                "Cloudinary",
+                "Email Integration",
+                "SEO",
+                "Hosting / Deployment",
+                "Client Requirement Analysis"
+            ]
         },
         {
             position: "Digital Ambassador Intern",
             company: "AAA Educators",
             period: "Jul 2025 - Sep 2025",
             location: "Blue Area, Islamabad, Pakistan",
-            description: "Promoted overseas education services through digital outreach and social media campaigns.",
+            description: "Promoted overseas education services through digital outreach and student consultation support.",
             responsibilities: [
-                "Created and executed digital outreach campaigns across multiple social platforms.",
-                "Assisted prospective students with course inquiries and facilitated consultant communication."
+                "Executed digital outreach initiatives and assisted prospective students with inquiries.",
+                "Facilitated communication between prospective students and education consultants."
             ],
-            technologies: ["Digital Outreach", "Social Media", "Communication", "Customer Relations"]
+            technologies: ["Digital Outreach", "Customer Relations", "Communication"]
         },
         {
-            position: "Student & Academic Developer",
+            position: "BS Computer Science Student",
             company: "Riphah International University",
             period: "2024 - Present",
             location: "Islamabad, Pakistan",
-            description: "Pursuing BS in Computer Science while maintaining various personal and academic projects.",
+            description: "Pursuing BS in Computer Science while working on algorithmic research and software projects.",
             responsibilities: [
-                "Studied OOP, Data Structures, Database Systems, Analysis of Algorithms, and Computer Architecture.",
-                "Mentored junior students in computer networking and basic coding.",
-                "Designed and coded custom interactive web landing pages for events."
+                "Studying OOP, Data Structures, Database Systems, Computer Architecture, and Analysis of Algorithms.",
+                "Mentored junior students in computer networking and programming fundamentals.",
+                "Implemented algorithm optimization projects, including Ant Colony Optimization schedulers."
             ],
-            technologies: ["C++", "Python", "MySQL", "OOP", "Data Structures", "Networking"]
+            technologies: ["C++", "Python", "Algorithms", "Database Systems", "OOP"]
         }
     ],
     projects: [
         {
             id: 1,
-            title: "Courtside",
-            category: "Full Stack",
-            technologies: "HTML, CSS, JavaScript, Firebase",
+            title: "MK Rockstar",
+            subtitle: "E-Commerce Website & Custom Admin Panel",
+            category: "E-Commerce & Admin Panel",
+            categoryBadge: "CLIENT PROJECT",
+            isClientProject: true,
+            role: "Freelance Full-Stack Developer",
+            technologies: [
+                "React",
+                "HTML",
+                "CSS",
+                "Vanilla JavaScript",
+                "Tailwind CSS",
+                "Firebase",
+                "Cloudinary",
+                "Email Integration",
+                "Responsive Design",
+                "SEO",
+                "Hosting / Deployment"
+            ],
             image: "/images/project-1.webp",
-            description: "Multi-sport reservation platform designed for sports facilities and players with user authentication, slot management, and admin dashboards (In Development)."
+            description: "Designed and developed a modern e-commerce website for MK Rockstar, featuring both the customer-facing storefront and a custom administration panel that enables the client to independently manage website content, product listings, and media uploads without developer intervention.",
+            keyFeatures: [
+                "Modern responsive e-commerce frontend interface",
+                "Product presentation and organized catalog display",
+                "Custom admin panel built for independent client content management",
+                "Admin-controlled image uploads via Cloudinary media management",
+                "Firebase integration for backend services and data handling",
+                "Email functionality and order-related email notifications",
+                "Responsive design optimized for mobile, tablet, and desktop viewports",
+                "SEO optimization and production hosting deployment"
+            ]
         },
         {
             id: 2,
-            title: "Football Reservation System (FRS)",
-            category: "Web Application",
-            technologies: "HTML, CSS, JavaScript, Firebase, Firestore",
+            title: "Leads BPO",
+            subtitle: "Business Website & Custom Administration System",
+            category: "Business Website & Admin System",
+            categoryBadge: "CLIENT PROJECT",
+            isClientProject: true,
+            role: "Freelance Full-Stack Developer",
+            technologies: [
+                "React",
+                "HTML",
+                "CSS",
+                "Vanilla JavaScript",
+                "Tailwind CSS",
+                "Firebase",
+                "Cloudinary",
+                "Email Integration",
+                "SEO",
+                "Hosting / Deployment"
+            ],
             image: "/images/project-2.webp",
-            description: "A complete football ground booking platform connecting players and ground owners with verification systems and search filtering."
+            description: "Designed and developed a professional business website for Leads BPO along with a custom admin panel and supporting operational functionality, allowing the client to manage site content, media assets, and incoming leads.",
+            keyFeatures: [
+                "Professional corporate business website with custom UI/UX",
+                "Fully responsive frontend interface across all device viewports",
+                "Custom admin panel for client-managed website content",
+                "Image and media asset management with Cloudinary integration",
+                "Firebase integration for backend storage and system data",
+                "Lead capture and contact form functionality with notification emails",
+                "SEO setup and production domain/hosting configuration"
+            ]
         },
         {
             id: 3,
-            title: "AeroNex Airline Management System",
-            category: "C++ / Desktop",
-            technologies: "HTML, CSS, JavaScript, C++",
-            image: "/images/project-3.webp",
-            description: "A complete airline reservation and management solution featuring flight scheduling, statistics dashboards, and administrative controls."
+            title: "Leads BPO Data Portal",
+            subtitle: "Custom Business Data Management Portal",
+            category: "Business Application & Data Portal",
+            categoryBadge: "CLIENT PROJECT",
+            isClientProject: true,
+            role: "Freelance Full-Stack Developer",
+            technologies: [
+                "React",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Firebase",
+                "Database Integration",
+                "Responsive Interface",
+                "Vercel"
+            ],
+            image: "/images/project-4.webp",
+            description: "Developed a dedicated web-based data portal for Leads BPO to organize, query, and manage business data through a tailored internal application designed specifically around the client's operational requirements.",
+            keyFeatures: [
+                "Custom dashboard and data management interface",
+                "Structured organization and quick retrieval of business information",
+                "Admin functionality tailored for internal operational workflows",
+                "Database and backend integration for structured data persistence",
+                "Responsive web-based portal interface for internal business use",
+                "Production deployment configured for client access"
+            ]
         },
         {
             id: 4,
-            title: "Client Data Management Portal",
-            category: "Database Portal",
-            technologies: "Supabase, SQL, JavaScript, HTML, CSS",
-            image: "/images/project-4.webp",
-            description: "Custom business solution for managing and searching large datasets with fast search functionality and secure access controls."
+            title: "Care Claims Solution",
+            subtitle: "Medical Billing / Healthcare Business Website",
+            category: "Healthcare Business Website",
+            categoryBadge: "CLIENT PROJECT",
+            isClientProject: true,
+            role: "Freelance Full-Stack Developer",
+            technologies: [
+                "React",
+                "HTML5",
+                "CSS3",
+                "JavaScript",
+                "Tailwind CSS",
+                "Responsive Design",
+                "SEO",
+                "Hosting / Deployment"
+            ],
+            image: "/images/project-5.webp",
+            description: "Designed and developed a clean, production-ready healthcare and medical billing business website for Care Claims Solution to present services, highlight client resources, and handle service inquiries.",
+            keyFeatures: [
+                "Professional healthcare and medical billing business presentation",
+                "Fully responsive frontend UI/UX tailored for desktop and mobile",
+                "Client-focused information architecture for clear service navigation",
+                "Inquiry form setup with email notification functionality",
+                "SEO fundamentals and production-ready hosting deployment"
+            ]
         },
         {
             id: 5,
-            title: "Personalized Event Landing Page",
-            category: "Frontend Design",
-            technologies: "HTML5, CSS3, JavaScript",
-            image: "/images/project-5.webp",
-            description: "Designed and coded a custom, interactive birthday landing page demonstrating front-end development capabilities."
+            title: "Business Communication Automation",
+            subtitle: "WhatsApp & Workflow Automation",
+            category: "Workflow Automation & APIs",
+            categoryBadge: "AUTOMATION PROJECT",
+            isClientProject: false,
+            role: "Automation Developer",
+            technologies: [
+                "n8n",
+                "WhatsApp Business Platform / API",
+                "Webhooks",
+                "APIs",
+                "Workflow Automation"
+            ],
+            image: "/images/automation-project.png",
+            description: "Developed business communication automation workflows utilizing WhatsApp API, n8n, webhooks, and backend integration logic to process automated messaging, trigger responses, and reduce manual communication overhead.",
+            keyFeatures: [
+                "Automated WhatsApp message dispatch and communication flows",
+                "Event-driven workflow execution using webhooks and API triggers",
+                "Automated responses to business inquiries and customer triggers",
+                "Business process automation to minimize repetitive manual communication",
+                "Custom backend workflow logic linking communication channels with API services"
+            ]
         },
         {
             id: 6,
-            title: "ACO Appliance Scheduler",
-            category: "Python / Optimization",
-            technologies: "Python, Algorithms",
-            image: "/images/placeholder.webp",
-            description: "Applied Ant Colony Optimization to schedule home appliances and reduce peak-hour electricity consumption."
+            title: "Ant Colony Optimization",
+            subtitle: "Algorithmic Optimization Project",
+            category: "Algorithms & Optimization",
+            categoryBadge: "ACADEMIC PROJECT",
+            isClientProject: false,
+            role: "Algorithm & Systems Developer",
+            technologies: [
+                "Python",
+                "Algorithms",
+                "Data Structures",
+                "OOP"
+            ],
+            image: "/images/aco-project.png",
+            description: "An algorithmic optimization project applying Ant Colony Optimization (ACO) principles to solve complex resource scheduling and computational pathfinding problems, demonstrating algorithmic design and computational thinking.",
+            keyFeatures: [
+                "Ant Colony Optimization heuristic algorithm implementation",
+                "Resource scheduling and pathfinding optimization logic",
+                "Convergence tracking and algorithmic performance evaluation",
+                "Clean object-oriented architecture in Python"
+            ]
         },
         {
             id: 7,
-            title: "Mafia Wars",
-            category: "Python / Game",
-            technologies: "Python, OOP",
-            image: "/images/placeholder.webp",
-            description: "A turn-based social deduction game with role-based mechanics inspired by the Mafia genre (In Development)."
+            title: "CourtSide",
+            subtitle: "Football Ground & Sports Reservation System",
+            category: "Full-Stack Reservation App",
+            categoryBadge: "FULL-STACK PROJECT",
+            isClientProject: false,
+            role: "Full-Stack Developer",
+            technologies: [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Firebase",
+                "Firestore"
+            ],
+            image: "/images/project-1.webp",
+            description: "A complete sports facility booking platform enabling users to search facilities, view availability, and reserve time slots, paired with administrative controls for facility owners.",
+            keyFeatures: [
+                "Reservation and booking workflow for sports facilities and ground owners",
+                "Slot availability management and search filtering",
+                "User authentication and database management with Firebase/Firestore",
+                "Responsive frontend interface for mobile and desktop users",
+                "Admin panel for facility operators to manage time slots"
+            ]
         },
         {
             id: 8,
-            title: "Electricity Bill Calculator",
-            category: "Python / Utility",
-            technologies: "Python, OOP",
-            image: "/images/placeholder.webp",
-            description: "Utility application for estimating electricity bills based on unit consumption tracking and tariff-based billing."
+            title: "AeroNex",
+            subtitle: "Airline Management System",
+            category: "Software Development & C++",
+            categoryBadge: "ACADEMIC PROJECT",
+            isClientProject: false,
+            role: "Software Developer",
+            technologies: [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "C++"
+            ],
+            image: "/images/project-3.webp",
+            description: "An airline management system featuring flight scheduling, booking logic, passenger data management, statistics dashboards, and administrative controls.",
+            keyFeatures: [
+                "Flight scheduling and seat reservation logic",
+                "Structured data handling and CRUD operations",
+                "Administrative controls and system statistics overview",
+                "Demonstration of core software engineering and object-oriented principles"
+            ]
         }
     ],
     contact: {
@@ -137,18 +325,42 @@ export const config = {
     },
     skills: {
         develop: {
-            title: "SOFTWARE DEVELOPER",
-            description: "Building database-driven & full-stack web applications",
-            details: "Developing full-stack web applications, designing relational schemas, and optimizing database systems. Experienced in C++, JavaScript, Python, and SQL.",
-            tools: ["JavaScript", "Python", "C++", "HTML5", "CSS3", "SQL", "Node.js", "Express.js", "MySQL", "MongoDB", "Supabase", "Firebase"]
+            title: "FULL-STACK WEB DEVELOPER",
+            description: "Production Web Applications, Admin Dashboards & Data Portals",
+            details: "Designing and building custom client websites, e-commerce platforms, admin control panels, and data portals. Experienced in React, Tailwind CSS, JavaScript, Firebase, Cloudinary, API integrations, and Vercel hosting.",
+            tools: [
+                "React",
+                "Tailwind CSS",
+                "JavaScript",
+                "HTML5 / CSS3",
+                "Firebase",
+                "Supabase",
+                "Cloudinary",
+                "REST APIs",
+                "Webhooks",
+                "Email Integration",
+                "SEO",
+                "Vercel"
+            ]
         },
         design: {
             title: "CORE COMPETENCIES",
-            description: "Software engineering & algorithm design",
-            details: "Strong understanding of OOP, DBMS, Data Structures & Algorithms, and Computer Architecture. Experienced with development tools like Git, GitHub, VS Code, and database optimization.",
-            tools: ["OOP", "Data Structures", "Algorithms", "Database Normalization", "System Design", "Git", "GitHub", "VS Code", "Vercel"]
+            description: "Client Delivery, Software Engineering & Business Automation",
+            details: "Translating client requirements into functional digital systems, designing intuitive admin interfaces, configuring production hosting, and building automated communication workflows.",
+            tools: [
+                "Client Requirement Analysis",
+                "Admin Dashboard Development",
+                "Data Portal Development",
+                "E-Commerce Solutions",
+                "Workflow Automation",
+                "n8n / Webhooks",
+                "Domain & DNS Configuration",
+                "Git & GitHub",
+                "OOP & Algorithms"
+            ]
         }
     }
 };
+
 
 

@@ -2,13 +2,16 @@ import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useEffect } from "react";
-import { config } from "../config";
+import { useEffect, useState } from "react";
+import { config, ProjectItem } from "../config";
 import { Link } from "react-router-dom";
+import ProjectModal from "./ProjectModal";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Work = () => {
+  const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
+
   useEffect(() => {
     // Disable pinning on mobile to allow scrolling
     if (window.innerWidth <= 768) return;
@@ -58,44 +61,90 @@ const Work = () => {
       ScrollTrigger.getById("work")?.kill();
     };
   }, []);
+
   return (
     <div className="work-section" id="work">
       <div className="work-container section-container">
-        <h2>
-          My <span>Work</span>
-        </h2>
+        <div className="work-header">
+          <h2>
+            My <span>Work</span>
+          </h2>
+          <div className="client-work-summary">
+            <p>
+              I have designed and developed custom digital solutions for clients across e-commerce, business services, healthcare, and operations — from customer-facing websites to admin panels, data portals, and workflow automation.
+            </p>
+          </div>
+        </div>
+
         <div className="work-flex">
-          {config.projects.slice(0, 5).map((project, index) => (
+          {config.projects.map((project, index) => (
             <div className="work-box" key={project.id}>
               <div className="work-info">
-                <div className="work-title">
-                  <h3>0{index + 1}</h3>
+                <div className="work-top-bar">
+                  <span className={`work-badge ${project.isClientProject ? "work-badge-client" : "work-badge-tech"}`}>
+                    {project.categoryBadge}
+                  </span>
+                  <h3 className="work-number">0{index + 1}</h3>
+                </div>
 
+                <div className="work-title">
                   <div>
                     <h4>{project.title}</h4>
-                    <p>{project.category}</p>
+                    <p className="work-subtitle">{project.subtitle}</p>
                   </div>
                 </div>
-                <h4>Tools and features</h4>
-                <p>{project.technologies}</p>
+
+                <div className="work-tech-section">
+                  <h5>Technologies</h5>
+                  <div className="work-tech-pills">
+                    {project.technologies.slice(0, 4).map((tech, idx) => (
+                      <span key={idx} className="work-tech-pill">{tech}</span>
+                    ))}
+                    {project.technologies.length > 4 && (
+                      <span className="work-tech-pill work-tech-more">+{project.technologies.length - 4}</span>
+                    )}
+                  </div>
+                </div>
+
+                <button
+                  className="work-details-btn"
+                  onClick={() => setSelectedProject(project)}
+                  data-cursor="disable"
+                >
+                  View Case Study & Details →
+                </button>
               </div>
-              <WorkImage image={project.image} alt={project.title} />
+
+              <div
+                className="work-image-wrapper"
+                onClick={() => setSelectedProject(project)}
+                title="Click to view details"
+              >
+                <WorkImage image={project.image} alt={project.title} />
+              </div>
             </div>
           ))}
+
           {/* See All Works Button */}
           <div className="work-box work-box-cta">
             <div className="see-all-works">
-              <h3>Want to see more?</h3>
-              <p>Explore all of my projects and creations</p>
+              <h3>Explore All Projects</h3>
+              <p>View complete catalog and detailed case studies</p>
               <Link to="/myworks" className="see-all-btn" data-cursor="disable">
-                See All Works →
+                All Works Catalog →
               </Link>
             </div>
           </div>
         </div>
       </div>
+
+      <ProjectModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
     </div>
   );
 };
 
 export default Work;
+

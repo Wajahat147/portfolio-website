@@ -7,52 +7,52 @@ interface TechItem {
 }
 
 // All tech stack items with their icons and official URLs
-// Perfect inverted pyramid: 10 -> 8 -> 6 -> 4 -> 2
+// Perfect inverted pyramid structure
 const techStack: TechItem[][] = [
-  // Row 1 - 10 items (largest)
+  // Row 1 - 10 items (Primary Web Stack)
   [
-    { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg", url: "https://python.org" },
+    { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg", url: "https://react.dev" },
     { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
-    { name: "C++", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg", url: "https://isocpp.org" },
+    { name: "Tailwind CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg", url: "https://tailwindcss.com" },
     { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg", url: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
     { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg", url: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
-    { name: "SQL", icon: "https://img.icons8.com/color/48/sql.png", url: "https://en.wikipedia.org/wiki/SQL" },
-    { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg", url: "https://react.dev" },
-    { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg", url: "https://nodejs.org" },
-    { name: "Express.js", icon: "https://img.icons8.com/color/48/express-js.png", url: "https://expressjs.com" },
-    { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg", url: "https://git-scm.com" },
-  ],
-  // Row 2 - 8 items
-  [
-    { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg", url: "https://mysql.com" },
-    { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg", url: "https://mongodb.com" },
     { name: "Firebase", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg", url: "https://firebase.google.com" },
     { name: "Supabase", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg", url: "https://supabase.com" },
-    { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg", url: "https://github.com" },
-    { name: "VS Code", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg", url: "https://code.visualstudio.com" },
-    { name: "IntelliJ", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg", url: "https://www.jetbrains.com/idea/" },
-    { name: "NetBeans", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg", url: "https://netbeans.apache.org/" },
-  ],
-  // Row 3 - 6 items
-  [
-    { name: "Workbench", icon: "https://img.icons8.com/color/48/mysql.png", url: "https://www.mysql.com/products/workbench/" },
-    { name: "Oracle SQL", icon: "https://img.icons8.com/color/48/oracle.png", url: "https://www.oracle.com/database/technologies/appdev/sqldev.html" },
+    { name: "Cloudinary", icon: "https://img.icons8.com/color/48/cloudinary.png", url: "https://cloudinary.com" },
+    { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg", url: "https://nodejs.org" },
     { name: "Vercel", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg", url: "https://vercel.com" },
-    { name: "MS Word", icon: "https://img.icons8.com/color/48/microsoft-word-2019.png", url: "https://www.microsoft.com/microsoft-365/word" },
-    { name: "MS Excel", icon: "https://img.icons8.com/color/48/microsoft-excel-2019.png", url: "https://www.microsoft.com/microsoft-365/excel" },
-    { name: "MS PPT", icon: "https://img.icons8.com/color/48/microsoft-powerpoint-2019.png", url: "https://www.microsoft.com/microsoft-365/powerpoint" },
   ],
-  // Row 4 - 4 items
+  // Row 2 - 8 items (Tools, Services & Backend)
+  [
+    { name: "Express.js", icon: "https://img.icons8.com/color/48/express-js.png", url: "https://expressjs.com" },
+    { name: "n8n", icon: "https://img.icons8.com/color/48/workflow.png", url: "https://n8n.io" },
+    { name: "WhatsApp API", icon: "https://img.icons8.com/color/48/whatsapp.png", url: "https://developers.facebook.com/docs/whatsapp" },
+    { name: "Webhooks", icon: "https://img.icons8.com/color/48/api.png", url: "https://en.wikipedia.org/wiki/Webhook" },
+    { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg", url: "https://git-scm.com" },
+    { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg", url: "https://github.com" },
+    { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg", url: "https://python.org" },
+    { name: "C++", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg", url: "https://isocpp.org" },
+  ],
+  // Row 3 - 6 items (Databases & Development Tools)
+  [
+    { name: "SQL", icon: "https://img.icons8.com/color/48/sql.png", url: "https://en.wikipedia.org/wiki/SQL" },
+    { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg", url: "https://mysql.com" },
+    { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg", url: "https://mongodb.com" },
+    { name: "VS Code", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg", url: "https://code.visualstudio.com" },
+    { name: "SEO", icon: "https://img.icons8.com/color/48/search.png", url: "https://en.wikipedia.org/wiki/Search_engine_optimization" },
+    { name: "DNS / Web", icon: "https://img.icons8.com/color/48/domain.png", url: "https://en.wikipedia.org/wiki/Domain_Name_System" },
+  ],
+  // Row 4 - 4 items (Core Concepts & Architecture)
   [
     { name: "OOP", icon: "https://img.icons8.com/color/48/code.png", url: "https://en.wikipedia.org/wiki/Object-oriented_programming" },
     { name: "DSA", icon: "https://img.icons8.com/color/48/algorithm.png", url: "https://en.wikipedia.org/wiki/Data_structure" },
-    { name: "Networking", icon: "https://img.icons8.com/color/48/network.png", url: "https://en.wikipedia.org/wiki/Computer_network" },
-    { name: "Hardware", icon: "https://img.icons8.com/color/48/cpu.png", url: "https://en.wikipedia.org/wiki/Computer_architecture" },
-  ],
-  // Row 5 - 2 items (tip of pyramid)
-  [
     { name: "Sys Design", icon: "https://img.icons8.com/color/48/hierarchy.png", url: "https://en.wikipedia.org/wiki/Systems_design" },
-    { name: "AI Video", icon: "https://img.icons8.com/color/48/video.png", url: "https://en.wikipedia.org/wiki/Artificial_intelligence" },
+    { name: "REST APIs", icon: "https://img.icons8.com/color/48/api.png", url: "https://en.wikipedia.org/wiki/REST" },
+  ],
+  // Row 5 - 2 items (Tip of pyramid)
+  [
+    { name: "Client Solutions", icon: "https://img.icons8.com/color/48/handshake.png", url: "https://linkedin.com/in/wajahatrehman" },
+    { name: "Automation", icon: "https://img.icons8.com/color/48/process.png", url: "https://n8n.io" },
   ],
 ];
 

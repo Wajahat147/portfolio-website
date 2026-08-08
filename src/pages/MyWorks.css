@@ -140,3 +140,68 @@
     grid-template-columns: 1fr;
   }
 }
+
+.myworks-badge-container {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+}
+
+.myworks-badge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.myworks-card-subtitle {
+  font-size: 13px;
+  color: var(--accentColor);
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+
+.myworks-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.myworks-tech-pill {
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #d0d0d0;
+  padding: 3px 8px;
+  border-radius: 12px;
+}
+
+.pill-more {
+  background: rgba(194, 164, 255, 0.15);
+  color: var(--accentColor);
+  border-color: rgba(194, 164, 255, 0.3);
+}
+
+.myworks-card-btn {
+  background: transparent;
+  border: 1px solid rgba(194, 164, 255, 0.4);
+  color: var(--accentColor);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  width: 100%;
+}
+
+.myworks-card-btn:hover {
+  background: var(--accentColor);
+  color: #000;
+  box-shadow: 0 5px 15px rgba(194, 164, 255, 0.3);
+}
+
