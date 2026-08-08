@@ -186,22 +186,67 @@
   border-color: rgba(194, 164, 255, 0.3);
 }
 
+.myworks-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 15px;
+}
+
 .myworks-card-btn {
+  flex: 1;
   background: transparent;
   border: 1px solid rgba(194, 164, 255, 0.4);
   color: var(--accentColor);
-  padding: 8px 16px;
+  padding: 8px 14px;
   border-radius: 20px;
-  font-size: 12px;
-  font-weight: 500;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
   cursor: pointer;
   transition: all 0.25s ease;
-  width: 100%;
+  text-align: center;
 }
 
 .myworks-card-btn:hover {
+  background: rgba(194, 164, 255, 0.15);
+  border-color: var(--accentColor);
+}
+
+.myworks-live-btn {
+  flex: 1;
   background: var(--accentColor);
   color: #000;
-  box-shadow: 0 5px 15px rgba(194, 164, 255, 0.3);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  text-align: center;
 }
+
+.myworks-live-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(194, 164, 255, 0.4);
+  color: #000;
+}
+
+.myworks-private-pill {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #adacac;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
 

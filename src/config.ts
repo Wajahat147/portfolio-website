@@ -5,9 +5,11 @@ export interface ProjectItem {
     category: string;
     categoryBadge: string;
     isClientProject: boolean;
+    isPrivatePortal?: boolean;
     role: string;
     technologies: string[];
     image: string;
+    adminImage?: string;
     description: string;
     keyFeatures: string[];
     liveUrl?: string;
@@ -100,9 +102,10 @@ export const config = {
             title: "MK Rockstar",
             subtitle: "E-Commerce Website & Custom Admin Panel",
             category: "E-Commerce & Admin Panel",
-            categoryBadge: "CLIENT PROJECT",
+            categoryBadge: "CLIENT PROJECT / E-COMMERCE",
             isClientProject: true,
             role: "Freelance Full-Stack Developer",
+            liveUrl: "https://mkrockstar.co",
             technologies: [
                 "React",
                 "HTML",
@@ -116,7 +119,8 @@ export const config = {
                 "SEO",
                 "Hosting / Deployment"
             ],
-            image: "/images/project-1.webp",
+            image: "/images/mkrockstar-showcase.png",
+            adminImage: "/images/mkrockstar-admin.png",
             description: "Designed and developed a modern e-commerce website for MK Rockstar, featuring both the customer-facing storefront and a custom administration panel that enables the client to independently manage website content, product listings, and media uploads without developer intervention.",
             keyFeatures: [
                 "Modern responsive e-commerce frontend interface",
@@ -134,9 +138,10 @@ export const config = {
             title: "Leads BPO",
             subtitle: "Business Website & Custom Administration System",
             category: "Business Website & Admin System",
-            categoryBadge: "CLIENT PROJECT",
+            categoryBadge: "CLIENT PROJECT / BUSINESS WEBSITE",
             isClientProject: true,
             role: "Freelance Full-Stack Developer",
+            liveUrl: "https://leadsbpo.co",
             technologies: [
                 "React",
                 "HTML",
@@ -149,7 +154,8 @@ export const config = {
                 "SEO",
                 "Hosting / Deployment"
             ],
-            image: "/images/project-2.webp",
+            image: "/images/leadsbpo-showcase.png",
+            adminImage: "/images/leadsbpo-admin.png",
             description: "Designed and developed a professional business website for Leads BPO along with a custom admin panel and supporting operational functionality, allowing the client to manage site content, media assets, and incoming leads.",
             keyFeatures: [
                 "Professional corporate business website with custom UI/UX",
@@ -166,8 +172,9 @@ export const config = {
             title: "Leads BPO Data Portal",
             subtitle: "Custom Business Data Management Portal",
             category: "Business Application & Data Portal",
-            categoryBadge: "CLIENT PROJECT",
+            categoryBadge: "CLIENT PROJECT / DATA PORTAL",
             isClientProject: true,
+            isPrivatePortal: true,
             role: "Freelance Full-Stack Developer",
             technologies: [
                 "React",
@@ -179,7 +186,7 @@ export const config = {
                 "Responsive Interface",
                 "Vercel"
             ],
-            image: "/images/project-4.webp",
+            image: "/images/leadsbpo-dataportal.png",
             description: "Developed a dedicated web-based data portal for Leads BPO to organize, query, and manage business data through a tailored internal application designed specifically around the client's operational requirements.",
             keyFeatures: [
                 "Custom dashboard and data management interface",
@@ -195,9 +202,10 @@ export const config = {
             title: "Care Claims Solution",
             subtitle: "Medical Billing / Healthcare Business Website",
             category: "Healthcare Business Website",
-            categoryBadge: "CLIENT PROJECT",
+            categoryBadge: "CLIENT PROJECT / HEALTHCARE",
             isClientProject: true,
             role: "Freelance Full-Stack Developer",
+            liveUrl: "https://careclaimssolutions.com",
             technologies: [
                 "React",
                 "HTML5",
@@ -208,7 +216,7 @@ export const config = {
                 "SEO",
                 "Hosting / Deployment"
             ],
-            image: "/images/project-5.webp",
+            image: "/images/careclaims-showcase.png",
             description: "Designed and developed a clean, production-ready healthcare and medical billing business website for Care Claims Solution to present services, highlight client resources, and handle service inquiries.",
             keyFeatures: [
                 "Professional healthcare and medical billing business presentation",
@@ -223,7 +231,7 @@ export const config = {
             title: "Business Communication Automation",
             subtitle: "WhatsApp & Workflow Automation",
             category: "Workflow Automation & APIs",
-            categoryBadge: "AUTOMATION PROJECT",
+            categoryBadge: "AUTOMATION / BUSINESS SOLUTION",
             isClientProject: false,
             role: "Automation Developer",
             technologies: [
@@ -248,7 +256,7 @@ export const config = {
             title: "Ant Colony Optimization",
             subtitle: "Algorithmic Optimization Project",
             category: "Algorithms & Optimization",
-            categoryBadge: "ACADEMIC PROJECT",
+            categoryBadge: "ACADEMIC PROJECT / ALGORITHM",
             isClientProject: false,
             role: "Algorithm & Systems Developer",
             technologies: [
@@ -361,6 +369,7 @@ export const config = {
         }
     }
 };
+
 
 
 

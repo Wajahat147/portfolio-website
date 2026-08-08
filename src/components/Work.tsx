@@ -91,6 +91,7 @@ const Work = () => {
                   <div>
                     <h4>{project.title}</h4>
                     <p className="work-subtitle">{project.subtitle}</p>
+                    <p className="work-card-desc">{project.description}</p>
                   </div>
                 </div>
 
@@ -106,13 +107,31 @@ const Work = () => {
                   </div>
                 </div>
 
-                <button
-                  className="work-details-btn"
-                  onClick={() => setSelectedProject(project)}
-                  data-cursor="disable"
-                >
-                  View Case Study & Details →
-                </button>
+                <div className="work-card-actions">
+                  <button
+                    className="work-details-btn"
+                    onClick={() => setSelectedProject(project)}
+                    data-cursor="disable"
+                  >
+                    VIEW DETAILS
+                  </button>
+                  {project.liveUrl ? (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="work-live-btn"
+                      data-cursor="disable"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      VIEW LIVE PROJECT ↗
+                    </a>
+                  ) : project.isPrivatePortal ? (
+                    <span className="work-private-pill">
+                      INTERNAL SYSTEM
+                    </span>
+                  ) : null}
+                </div>
               </div>
 
               <div

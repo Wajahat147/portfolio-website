@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { MdClose, MdLaunch, MdCode, MdCheckCircle } from "react-icons/md";
+import { MdClose, MdLaunch, MdCode, MdCheckCircle, MdLock } from "react-icons/md";
 import { ProjectItem } from "../config";
 import "./styles/ProjectModal.css";
 
@@ -53,7 +53,6 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
             >
               {project.categoryBadge}
             </span>
-            <span className="project-badge badge-category">{project.category}</span>
           </div>
           <h2>{project.title}</h2>
           <h3>{project.subtitle}</h3>
@@ -65,12 +64,32 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
         <div className="project-modal-body">
           <div className="project-modal-section">
             <h4>Overview</h4>
-            <p>{project.description}</p>
+            <p className="project-overview-text">{project.description}</p>
+          </div>
+
+          {/* Project Screenshots & Previews */}
+          <div className="project-modal-section">
+            <h4>Project Interface & Screenshots</h4>
+            <div className="project-modal-gallery">
+              <div className="gallery-item">
+                <span className="gallery-label">
+                  {project.isClientProject ? "Production Website Interface" : "System Interface"}
+                </span>
+                <img src={project.image} alt={`${project.title} screenshot`} className="gallery-img" />
+              </div>
+
+              {project.adminImage && (
+                <div className="gallery-item">
+                  <span className="gallery-label">Custom Admin Panel (Client Content & Media Management)</span>
+                  <img src={project.adminImage} alt={`${project.title} admin panel screenshot`} className="gallery-img" />
+                </div>
+              )}
+            </div>
           </div>
 
           {project.keyFeatures && project.keyFeatures.length > 0 && (
             <div className="project-modal-section">
-              <h4>Key Features & Client Deliverables</h4>
+              <h4>What I Built & Delivered</h4>
               <ul className="project-features-list">
                 {project.keyFeatures.map((feature, idx) => (
                   <li key={idx}>
@@ -95,7 +114,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
         </div>
 
         <div className="project-modal-footer">
-          {project.liveUrl && (
+          {project.liveUrl ? (
             <a
               href={project.liveUrl}
               target="_blank"
@@ -103,9 +122,14 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
               className="modal-btn modal-btn-primary"
               data-cursor="disable"
             >
-              <MdLaunch /> Live Project
+              <MdLaunch /> VIEW LIVE PROJECT ↗
             </a>
-          )}
+          ) : project.isPrivatePortal ? (
+            <span className="modal-private-badge">
+              <MdLock /> INTERNAL SYSTEM — URL NOT PUBLIC
+            </span>
+          ) : null}
+
           {project.githubUrl && (
             <a
               href={project.githubUrl}
@@ -114,9 +138,10 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
               className="modal-btn modal-btn-secondary"
               data-cursor="disable"
             >
-              <MdCode /> View Code
+              <MdCode /> VIEW CODE
             </a>
           )}
+
           <button
             className="modal-btn modal-btn-close"
             onClick={onClose}
@@ -131,3 +156,4 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
 };
 
 export default ProjectModal;
+

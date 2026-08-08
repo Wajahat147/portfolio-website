@@ -57,15 +57,32 @@ const MyWorks = () => {
                 )}
               </div>
 
-              <button
-                className="myworks-card-btn"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setSelectedProject(project);
-                }}
-              >
-                View Case Study & Details →
-              </button>
+              <div className="myworks-card-actions">
+                <button
+                  className="myworks-card-btn"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedProject(project);
+                  }}
+                >
+                  VIEW DETAILS
+                </button>
+                {project.liveUrl ? (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="myworks-live-btn"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    VIEW LIVE PROJECT ↗
+                  </a>
+                ) : project.isPrivatePortal ? (
+                  <span className="myworks-private-pill">
+                    INTERNAL SYSTEM
+                  </span>
+                ) : null}
+              </div>
             </div>
           </div>
         ))}
